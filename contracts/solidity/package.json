@@ -1,0 +1,19 @@
+{
+  "name": "tutorchain-contracts",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.js",
+    "clean": "rm -rf node_modules .cache && echo cleaned"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+    "hardhat": "^2.19.0",
+    "@openzeppelin/contracts": "^4.9.3",
+    "ethers": "^6.9.0",
+    "chai": "^4.3.7",
+    "mocha": "^10.2.0"
+  }
+}
